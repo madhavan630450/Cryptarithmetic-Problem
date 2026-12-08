@@ -1,6 +1,6 @@
 <h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
-print('Name:MARIMUTHU MATHAVAN')
-print('Register Number:212224230153')
+<h3>Name: MARIMUTHU MATHAVAN </h3>
+<h3>Register Number: 212224230153</h3>
 <H3>Aim:</H3>
 <p>
     To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
